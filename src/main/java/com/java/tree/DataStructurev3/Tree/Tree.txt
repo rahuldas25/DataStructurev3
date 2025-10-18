@@ -1,0 +1,66 @@
+
+
+---------------------Binary Tree---------------------------------
+
+*   A Binary Tree is a hierarchical data structure in which each node has at most two children:
+    Left child ,Right child
+
+
+*           10
+           /  \
+          5    15
+         / \     \
+        3   7     20
+i) parent/root= 10;
+ii) Level= 3
+iii) height=2
+iv) Maximum number of Nodes= 2^(h+1)-1 =7
+v) Number of Nodes at Level L= 2^L = 0->1 Node, 1->2 Node, 2->4 Node .
+vi) Ancestor of 3 = 5,10
+vii) SubTree of 5 = L[3],R[7]
+vii) Node of leaves = 3,7,20
+
+
+Types of Binary Trees:
+
+**Full Binary Tree: Every node has 0 or 2 children.
+Perfect Binary Tree: All internal nodes have 2 children and all leaf nodes are at the same level.
+**Complete Binary Tree: All levels except possibly the last are completely filled,
+ and the last level is filled from left to right.
+**Balanced Binary Tree: The height of the left and right subtrees of every node differ by at most 1.
+**Degenerate (Skewed) Binary Tree: Each parent has only one child (like a linked list).
+
+
+------------------------------Binary Search Tree--------------------------------------
+
+**) A Binary Search Tree is a binary tree where:
+   1. Left subtree of a node contains values less than the node’s key.
+   2. Right subtree of a node contains values greater than the node’s key.
+   3. Both left and right subtrees must also be BSTs.
+
+**)         50
+          /  \
+        30    70
+       / \    / \
+      20 40  60 80
+
+**) Left of 50 → values less than 50 (30, 20, 40)
+   Right of 50 → values greater than 50 (70, 60, 80)
+   This property holds for every node.
+
+**) Properties of a BST:
+
+1. An inorder traversal of a BST gives values in ascending order.(Sorted)
+2. Average search time complexity = O(log n) (for balanced trees).
+3. Most implementations don’t allow duplicates (though it’s possible with slight modifications).
+Height impacts performance:
+Balanced BST → O(log n) for insert, search, delete
+Skewed BST → O(n) in worst case (if elements inserted in sorted order).
+
+
+| Operation | Description                            | Time (Avg) | Time (Worst) |
+| --------- | -------------------------------------- | ---------- | ------------ |
+| Insert    | Add a new node in correct position     | O(log n)   | O(n)         |
+| Search    | Find a node                            | O(log n)   | O(n)         |
+| Delete    | Remove a node and restructure the tree | O(log n)   | O(n)         |
+| Traversal | Visit nodes in some order              | O(n)       | O(n)         |
